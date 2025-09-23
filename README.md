@@ -1,5 +1,5 @@
 # 🧼 Data Scrubber - Secure Wipe Utility
-A secure, cross-platform utility (Windows & Linux) to permanently erase data from your drives, making it completely unrecoverable. It uses a friendly Node.js menu and a powerful Python engine.
+A secure, cross-platform utility (Linux) to permanently erase data from your drives, making it completely unrecoverable. It uses a friendly Node.js menu and a powerful Python engine.
 
 ## ⚠️ CRITICAL WARNING ⚠️
 This tool permanently destroys data. Once you confirm a wipe, it's gone forever. Use with extreme caution. We are not responsible for any data loss.
@@ -29,16 +29,30 @@ Clone the code:
 
 ```git clone https://github.com/HeetPatel8126/DataScruber.git```<br>
 
-```cd data-scrubber```
-
 Install dependencies:
 
-npm install
+```npm install```<br>
+
+Use this cmd to download node modules<br>
+
+```npm install inquirer@8.2.4 chalk@4.1.2 ``` <br>
+
+Run this command in cmd to install Node.js dependencies for this application.
+
+Python dependencies that are used in it are alreay installed so no need to install them.
+
 
 ## ▶️ How to Run
-On Windows: Double-click start.bat or run ```.\start.bat``` in your terminal.
 
-On Linux: First, make the script executable ```chmod +x start.sh```, then run ```./start.sh```.
+After you have cloned the folder into your device navigate to the folder using,<br><br>
+```cd DataScruber ```
+
+After navigating to it check if all the files are there must include **index.js and main.py**. 
+
+After confirming it run this command in terminal<br><br>
+```sudo node index.js```
+
+NOTE: **It may ask for root privileges and you must give the privileges when you are running the application just be carefull that you don't select the drive that has the important data.**
 
 ## 💥 Wipe Modes Explained
 🐇 Quick Wipe: Fast but insecure. Deletes files, but they can be recovered.<br>
