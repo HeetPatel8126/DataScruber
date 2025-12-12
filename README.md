@@ -17,7 +17,6 @@ This tool permanently destroys data. Once you confirm a wipe, it's gone forever.
 
 🚫 Graceful Cancellation: Safely stop the process anytime with ```Ctrl+C```.
 
-🛡️ No Admin Needed: Runs without administrator/root privileges for safety.
 
 ## ⚙️ Requirements
 Node.js (v14+)
